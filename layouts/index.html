@@ -28,7 +28,7 @@
                     <p class="text-xl text-text-primary-light dark:text-text-primary-dark">{{ .description }}</p>
                     <div class="mt-6 flex justify-center md:justify-start">
                         <a href="{{ "/images/CV_KHALIL_AIT_NOUISSE_ENG.pdf" | relURL }}"
-                            class="inline-flex items-center gap-3 px-5 py-3 rounded-md border border-border-secondary-light dark:border-border-secondary-dark bg-bg-tertiary-light dark:bg-bg-tertiary-dark text-text-primary-light dark:text-text-primary-dark hover:bg-black hover:text-white hover:border-black dark:hover:bg-white dark:hover:text-black dark:hover:border-white transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 font-medium"
+                            class="cv-button inline-flex items-center gap-3 px-5 py-3 rounded-md border transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 font-medium"
                             target="_blank" rel="noopener noreferrer" aria-label="View my CV (opens in a new tab)">
                             <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none"
                                 stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
@@ -378,6 +378,32 @@
 </div>
 
 <style>
+    html:not(.dark) .cv-button {
+        background-color: #f3f4f6;
+        color: #1f2937;
+        border-color: #d4d4d8;
+    }
+
+    html.dark .cv-button {
+        background-color: #1a1a1a;
+        color: #f3f4f6;
+        border-color: #374151;
+    }
+
+    html:not(.dark) .cv-button:hover,
+    html:not(.dark) .cv-button:focus-visible {
+        background-color: #000;
+        color: #fff;
+        border-color: #000;
+    }
+
+    html.dark .cv-button:hover,
+    html.dark .cv-button:focus-visible {
+        background-color: #fff;
+        color: #000;
+        border-color: #fff;
+    }
+
     .project-card .aspect-w-16 {
         aspect-ratio: 16 / 9;
         padding-bottom: 0;
