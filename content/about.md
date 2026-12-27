@@ -4,8 +4,8 @@ draft: false
 layout: "about"
 ---
 
-I’m a passionate engineer who enjoys solving complex problems and building intelligent systems that scale.
+I'm a final-year engineering student at Centrale Lyon, pursuing a dual degree in Computer Science and Artificial Intelligence through an international programme with ENSAM Meknès.
 
-My interests lie at the intersection of Artificial Intelligence, Distributed Systems, and Cloud Engineering—designing AI-powered applications, resilient software architectures, and cloud-native platforms that bridge research and production.
+My interests lie in machine learning systems, language models and distributed computing. My previous work spans anomaly detection, multi-agent systems, information retrieval and software architecture.
 
-Beyond technology, I’m an explorer at heart, always chasing sunrises and sunsets for a fresh perspective.
+Outside engineering, I enjoy exploring new places, discovering different cultures and chasing sunsets.

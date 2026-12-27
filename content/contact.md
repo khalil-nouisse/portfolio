@@ -4,4 +4,4 @@ draft: false
 layout: "contact"
 ---
 
-You can contact me via Email, LinkedIn, Discord or X. I usually respond within a day.
+I'm happy to connect about machine learning, software engineering, research and potential collaborations.
