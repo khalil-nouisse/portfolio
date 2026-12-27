@@ -119,7 +119,8 @@
 <body
     class="min-h-screen bg-bg-primary-light dark:bg-bg-primary-dark text-text-primary-light dark:text-text-primary-dark">
     {{ partial "header" . }}
-    <main>
+    <main{{ if .IsHome }} class="pixel-background-surface"{{ end }}>
+        {{ if .IsHome }}{{ partial "pixel-background.html" . }}{{ end }}
         {{ block "main" . }}{{ end }}
     </main>
     {{ partial "footer" . }}
