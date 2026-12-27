@@ -15,7 +15,7 @@
 
                     {{ with $authorData.profile_image }}
                     <div class="flex-shrink-0">
-                        <img src="{{ . }}" alt="Profile Picture"
+                        <img src="{{ . | relURL }}" alt="Profile Picture"
                             class="w-40 h-40 md:w-48 md:h-48 rounded-full shadow-lg object-cover">
                     </div>
                     {{ end }}
