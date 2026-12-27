@@ -64,6 +64,31 @@
     </style>
 
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        bg: {
+                            primary: { light: '#ffffff', dark: '#121212' },
+                            secondary: { light: '#ffffff', dark: '#121212' },
+                            tertiary: { light: '#f3f4f6', dark: '#1a1a1a' },
+                        },
+                        text: {
+                            primary: { light: '#1f2937', dark: '#f3f4f6' },
+                            secondary: { light: '#4b5563', dark: '#9ca3af' },
+                        },
+                        border: {
+                            primary: { light: '#d4d4d8', dark: '#374151' },
+                            secondary: { light: '#d4d4d8', dark: '#374151' },
+                        },
+                        accent: { light: '#0369a1', dark: '#38bdf8' },
+                    },
+                },
+            },
+        };
+    </script>
     <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
     <script>
         if (localStorage.getItem('color-theme') === 'dark' || (!('color-theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
@@ -74,7 +99,11 @@
     </script>
     <style>
         :root {
-            color-scheme: light dark;
+            color-scheme: light;
+        }
+
+        html.dark {
+            color-scheme: dark;
         }
 
         .tech-icon {

@@ -1,6 +1,8 @@
 projects:
   - title: "S.E.A.M."
     subtitle: "Evidence-based technical skills extraction"
+    home_summary: "Built with CGI, S.E.A.M. identifies technical skills from source code and documentation, with evidence for each finding."
+    home_tech: "Go · Python · PostgreSQL / pgvector"
     description: "Developed in collaboration with CGI, S.E.A.M. extracts technical competencies from source code and project documentation. It combines deterministic analysis, hybrid retrieval and LLM-assisted reasoning to produce evidence-backed assessments within a self-hosted environment."
     tech: "Python, Go, FastAPI, RabbitMQ, PostgreSQL, pgvector, Docker"
     image: "/images/projects/SEAM4.png"
@@ -8,6 +10,8 @@ projects:
 
   - title: "RoboGuard-AI"
     subtitle: "Time-series anomaly detection & MLOps"
+    home_summary: "LSTM and GRU autoencoders detect anomalies in robotic telemetry, with real-time inference and model monitoring."
+    home_tech: "PyTorch · FastAPI · MLflow"
     description: "An end-to-end machine learning system for anomaly detection in multivariate robotic telemetry. It implements LSTM and GRU autoencoders, real-time inference, experiment tracking and operational monitoring."
     tech: "PyTorch, FastAPI, MLflow, Docker, Prometheus, Grafana"
     image: "/images/projects/roboguard-ai.png"

@@ -1,5 +1,7 @@
 experience:
   - company: "NT-SHIELD"
+    featured: true
+    home_year: 2026
     role: "Data Science Intern"
     period: "Jun 2026 – Aug 2026"
     description: "Developed an anomaly detection layer for BIMAC, an open banking platform."
@@ -7,11 +9,14 @@ experience:
       - "Designed read-only access-log ingestion and explainable alerts."
       - "Defined risk scenarios, engineered behavioural features and compared baseline models for hybrid scoring."
 
-  - company: "CGI × ENSAM Meknès"
+  - company: "CGI"
+    featured: true
+    home_year: 2026
     company_link: "https://www.cgi.com/"
     role: "AI Engineering Project Lead"
     period: "Feb 2026 – Jun 2026"
     country: "Meknès, Morocco"
+    home_summary: "Led a team of four to build S.E.A.M. with CGI, extracting technical skills from source code and documentation."
     description: "Led a team of four engineering students in collaboration with CGI to develop S.E.A.M., a platform for extracting technical competencies from software repositories."
     responsibilities:
       - "Led a team of four engineering students in collaboration with CGI to develop S.E.A.M., a platform for extracting technical competencies from software repositories."
@@ -20,6 +25,8 @@ experience:
       - "Implemented self-hosted infrastructure and monitoring using Docker, Prometheus and Grafana."
 
   - company: "XAI"
+    featured: true
+    home_year: 2025
     company_link: "https://xai.ma/"
     role: "AI Engineering Intern"
     period: "Aug 2025 – Sep 2025"
@@ -31,6 +38,8 @@ experience:
       - "Implemented retrieval-augmented generation using LangChain and FAISS."
 
   - company: "LIADTECH"
+    featured: true
+    home_year: 2025
     company_link: "https://www.liadtech.com/"
     role: "AI Engineering Intern"
     period: "Jul 2025 – Aug 2025"
