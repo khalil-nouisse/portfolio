@@ -1,0 +1,7 @@
+{{- $url := . | relURL -}}
+{{- $path := printf "static/%s" (strings.TrimPrefix "/" .) -}}
+{{- if fileExists $path -}}
+    {{- $version := readFile $path | sha256 -}}
+    {{- $url = printf "%s?v=%s" $url $version -}}
+{{- end -}}
+{{- return $url -}}

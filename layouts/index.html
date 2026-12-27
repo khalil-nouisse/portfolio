@@ -30,7 +30,7 @@
 
                 <div class="flex-shrink-0 flex flex-col items-center gap-4">
                     {{ with .profile_image }}
-                    <img src="{{ . | relURL }}" alt="Profile Picture"
+                    <img src="{{ partial "profile-image-url.html" . }}" alt="Profile Picture"
                         class="w-32 h-32 lg:w-36 lg:h-36 rounded-full shadow-lg object-cover">
                     {{ end }}
                     <div class="flex flex-row gap-3">
