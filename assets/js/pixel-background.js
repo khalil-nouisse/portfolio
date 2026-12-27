@@ -8,6 +8,7 @@
     const cell = 12;
     const trailDuration = 720;
     const rippleDuration = 4600;
+    const shape = canvas.dataset.shape;
     const trail = new Map();
     let ripple;
     let nextRipple = 0;
@@ -80,9 +81,46 @@
         nextRipple = performance.now() + 650;
     }
 
-    function drawPixel(x, y, opacity) {
+    function drawPixel(column, row, opacity) {
         context.globalAlpha = opacity;
-        context.fillRect(x * cell + 1, y * cell + 1, cell - 2, cell - 2);
+        const x = (column + 0.5) * cell;
+        const y = (row + 0.5) * cell;
+        const radius = cell / 2 - 1;
+
+        switch (shape) {
+            case 'circle':
+            case 'ring':
+                context.beginPath();
+                context.arc(x, y, radius - 0.5, 0, 2 * Math.PI);
+                if (shape === 'ring') {
+                    context.stroke();
+                } else {
+                    context.fill();
+                }
+                break;
+            case 'diamond':
+            case 'triangle':
+                context.beginPath();
+                context.moveTo(x, y - radius);
+                if (shape === 'diamond') {
+                    context.lineTo(x + radius, y);
+                    context.lineTo(x, y + radius);
+                    context.lineTo(x - radius, y);
+                } else {
+                    context.lineTo(x + radius, y + radius);
+                    context.lineTo(x - radius, y + radius);
+                }
+                context.closePath();
+                context.fill();
+                break;
+            case 'cross':
+                context.fillRect(x - radius, y - 1.5, radius * 2, 3);
+                context.fillRect(x - 1.5, y - radius, 3, radius - 1.5);
+                context.fillRect(x - 1.5, y + 1.5, 3, radius - 1.5);
+                break;
+            default:
+                context.fillRect(x - radius, y - radius, radius * 2, radius * 2);
+        }
     }
 
     function paint(now) {
@@ -91,6 +129,7 @@
         lastPaint = now;
         context.clearRect(0, 0, width, height);
         context.fillStyle = ink;
+        context.strokeStyle = ink;
 
         paintRipple(now);
 

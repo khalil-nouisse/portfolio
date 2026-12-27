@@ -1,5 +1,7 @@
 {{- $script := resources.Get "js/pixel-background.js" | minify | fingerprint -}}
-<canvas class="pixel-background" aria-hidden="true"></canvas>
+{{- $shapes := dict "/about" "circle" "/experience" "diamond" "/projects" "triangle" "/contact" "cross" "/blogs" "ring" -}}
+{{- $shape := index $shapes .Path | default "square" -}}
+<canvas class="pixel-background" data-shape="{{ $shape }}" aria-hidden="true"></canvas>
 <style>
     .pixel-background-surface {
         isolation: isolate;
