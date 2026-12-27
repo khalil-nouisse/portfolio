@@ -11,7 +11,7 @@ socials:
     url: "https://github.com/khalil-nouisse"
 
   - name: "LinkedIn"
-    url: "https://www.linkedin.com/in/khalil-ait-nouisse-8ab972248/"
+    url: "https://www.linkedin.com/in/khalil-ait-nouisse/"
 
   - name: "Discord"
     username: "_Khalil" # This is the username that will be copied

@@ -19,8 +19,8 @@ defaultContentLanguageInSubdir = false # Creates URLs like /en/blog/
   email = "khalil.ait.nouisse1@gmail.com"
   github = "https://github.com/khalil-nouisse"
   github_username = "khalil-nouisse"
-  linkedin = "https://www.linkedin.com/in/khalil-ait-nouisse-8ab972248/"
-  linkedin_username = "khalilaitnouisse"
+  linkedin = "https://www.linkedin.com/in/khalil-ait-nouisse/"
+  linkedin_username = "khalil-ait-nouisse"
   twitter = "https://x.com/nouisse_ait"
   twitter_username = "nouisse_khalil"
   discord = "ait_nouisse"
@@ -41,4 +41,4 @@ defaultContentLanguageInSubdir = false # Creates URLs like /en/blog/
   [[menu.main]]
     name = "Contact Me" # Note: "Contact" is used in language-specific menus above for consistency
     pageRef = "/contact"
-    weight = 5 
+    weight = 5
